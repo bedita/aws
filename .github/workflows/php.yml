@@ -22,17 +22,17 @@ jobs:
   cs:
     uses: bedita/github-workflows/.github/workflows/php-cs.yml@v2
     with:
-      php_versions: '["8.5"]'
+      php_versions: '["8.6"]'
 
   psalm:
     uses: bedita/github-workflows/.github/workflows/php-psalm.yml@v2
     with:
-      php_versions: '["8.5"]'
+      php_versions: '["8.6"]'
 
   stan:
     uses: bedita/github-workflows/.github/workflows/php-stan.yml@v2
     with:
-      php_versions: '["8.5"]'
+      php_versions: '["8.6"]'
 
   unit:
     name: 'Run unit tests'
@@ -43,9 +43,9 @@ jobs:
       fail-fast: false
       matrix:
         php:
-          - '8.3'
           - '8.4'
           - '8.5'
+          - '8.6'
 
 
     env:

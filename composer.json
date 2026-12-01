@@ -1,12 +1,12 @@
 {
     "name": "bedita/aws",
-    "description": "BEdita 5 plugin for applications that use AWS resources such as S3",
+    "description": "BEdita plugin for applications that use AWS resources such as S3",
     "type": "cakephp-plugin",
     "require": {
         "php": ">= 8.3",
         "ext-openssl": "*",
         "aws/aws-sdk-php": "^3.222",
-        "bedita/core": "^6.0",
+        "bedita/core": "^6.19",
         "cakephp/cakephp": "^5",
         "lcobucci/jwt": "^4.2.1",
         "league/flysystem": "^3.30.2",
@@ -21,7 +21,7 @@
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpunit/phpunit": "^11.5",
-        "vimeo/psalm": "^6.8"
+        "vimeo/psalm": "^7"
     },
     "suggest": {
         "cakephp/authentication": "^3.3"
